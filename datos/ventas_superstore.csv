@@ -1,0 +1,41 @@
+Order ID,Order Date,Ship Date,Ship Mode,Customer Name,Segment,City,State,Country,Postal Code,Region,Product ID,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+CA-2024-1001,2024-03-12,2024-03-15,Second Class,Claire Gute,Consumer,Henderson,Kentucky,United States,42420,Central,FUR-CH-1001,Furniture,Chairs,HON 5400 Series Task Chair,731.94,3,0.00,145.10
+CA-2024-1002,2024-04-02,2024-04-06,Standard Class,Sean O'Donnell,Corporate,Los Angeles,California,United States,90049,West,TEC-PH-3001,Technology,Phones,Apple iPhone 11,2159.68,2,0.10,302.35
+CA-2024-1003,2024-05-19,2024-05-23,Standard Class,Greg Tran,Consumer,Fort Lauderdale,Florida,United States,33311,South,OFF-AP-2002,Office Supplies,Appliances,Hoover Upright Vacuum,661.40,2,0.20,-120.45
+CA-2024-1004,2024-06-07,2024-06-11,First Class,Tom Ashbrook,Home Office,Chicago,Illinois,United States,60610,Central,FUR-TA-1003,Furniture,Tables,Bevis Conference Table,1094.85,1,0.15,-205.30
+CA-2024-1005,2024-07-15,2024-07-19,Standard Class,Brosina Hoffman,Consumer,New York,New York,United States,10009,East,OFF-PA-2004,Office Supplies,Paper,Xerox Copy Paper 20 lb,154.86,6,0.00,66.20
+CA-2024-1006,2024-08-23,2024-08-26,Second Class,Ken Heiss,Corporate,Houston,Texas,United States,77041,Central,TEC-MA-3004,Technology,Machines,Cisco TelePresence System,2263.86,1,0.30,-680.20
+CA-2024-1007,2024-09-11,2024-09-14,Standard Class,Julia West,Consumer,San Diego,California,United States,92024,West,FUR-CH-1002,Furniture,Chairs,Global Deluxe Stacking Chair,424.65,5,0.00,98.30
+CA-2024-1008,2024-10-28,2024-11-01,Standard Class,Eugene Barchas,Home Office,Seattle,Washington,United States,98103,West,TEC-AC-3003,Technology,Accessories,Logitech Wireless Mouse,329.32,4,0.05,86.40
+CA-2024-1009,2024-11-14,2024-11-18,Second Class,Maria Etezadi,Corporate,Philadelphia,Pennsylvania,United States,19140,East,OFF-ST-2001,Office Supplies,Storage,Rogers Locking File Cabinet,558.10,2,0.10,92.75
+CA-2024-1010,2024-12-09,2024-12-12,Standard Class,Rick Duston,Consumer,Dallas,Texas,United States,75217,Central,TEC-CO-3005,Technology,Copiers,Canon imageCLASS Printer,1399.90,2,0.00,349.95
+CA-2025-1001,2025-01-08,2025-01-11,Standard Class,Claire Gute,Consumer,Henderson,Kentucky,United States,42420,Central,FUR-CH-1001,Furniture,Chairs,HON 5400 Series Task Chair,487.96,2,0.00,96.73
+CA-2025-1002,2025-01-21,2025-01-25,Standard Class,Sean O'Donnell,Corporate,Los Angeles,California,United States,90049,West,TEC-PH-3002,Technology,Phones,Samsung Galaxy S8,1169.70,2,0.05,168.45
+CA-2025-1003,2025-02-04,2025-02-08,First Class,Greg Tran,Consumer,Fort Lauderdale,Florida,United States,33311,South,OFF-EN-2003,Office Supplies,Binders,Avery Binder Clips,129.76,8,0.00,58.60
+CA-2025-1004,2025-02-17,2025-02-21,Standard Class,Tom Ashbrook,Home Office,Chicago,Illinois,United States,60610,Central,FUR-BO-1004,Furniture,Bookcases,Sauder Classic Bookcase,696.90,2,0.15,-84.25
+CA-2025-1005,2025-03-06,2025-03-10,Second Class,Brosina Hoffman,Consumer,New York,New York,United States,10009,East,OFF-PA-2004,Office Supplies,Paper,Xerox Copy Paper 20 lb,309.72,12,0.00,132.40
+CA-2025-1006,2025-03-19,2025-03-23,Standard Class,Ken Heiss,Corporate,Houston,Texas,United States,77041,Central,TEC-AC-3003,Technology,Accessories,Logitech Wireless Mouse,493.98,6,0.05,129.60
+CA-2025-1007,2025-03-27,2025-03-31,Standard Class,Julia West,Consumer,San Diego,California,United States,92024,West,FUR-CH-1002,Furniture,Chairs,Global Deluxe Stacking Chair,254.79,3,0.00,58.98
+CA-2025-1008,2025-04-09,2025-04-13,Standard Class,Eugene Barchas,Home Office,Seattle,Washington,United States,98103,West,OFF-AP-2002,Office Supplies,Appliances,Hoover Upright Vacuum,330.70,1,0.20,-60.23
+CA-2025-1009,2025-04-22,2025-04-26,Second Class,Maria Etezadi,Corporate,Philadelphia,Pennsylvania,United States,19140,East,FUR-FU-1005,Furniture,Furnishings,Novimex Swivel Armchair,612.45,3,0.10,45.10
+CA-2025-1010,2025-05-05,2025-05-09,Standard Class,Rick Duston,Consumer,Dallas,Texas,United States,75217,Central,TEC-CO-3005,Technology,Copiers,Canon imageCLASS Printer,1749.88,2,0.05,402.15
+CA-2025-1011,2025-05-18,2025-05-22,First Class,Claire Gute,Consumer,Henderson,Kentucky,United States,42420,Central,OFF-ST-2001,Office Supplies,Storage,Rogers Locking File Cabinet,279.05,1,0.10,46.38
+CA-2025-1012,2025-05-29,2025-06-02,Standard Class,Sean O'Donnell,Corporate,Los Angeles,California,United States,90049,West,TEC-PH-3001,Technology,Phones,Apple iPhone 11,3239.52,3,0.10,453.53
+CA-2025-1013,2025-06-10,2025-06-14,Second Class,Greg Tran,Consumer,Fort Lauderdale,Florida,United States,33311,South,FUR-CH-1001,Furniture,Chairs,HON 5400 Series Task Chair,975.92,4,0.05,173.55
+CA-2025-1014,2025-06-24,2025-06-28,Standard Class,Tom Ashbrook,Home Office,Chicago,Illinois,United States,60610,Central,TEC-MA-3004,Technology,Machines,Cisco TelePresence System,1617.04,1,0.30,-485.85
+CA-2025-1015,2025-07-07,2025-07-11,Standard Class,Brosina Hoffman,Consumer,New York,New York,United States,10009,East,OFF-EN-2003,Office Supplies,Binders,Avery Binder Clips,162.20,10,0.00,73.25
+CA-2025-1016,2025-07-23,2025-07-27,Second Class,Ken Heiss,Corporate,Houston,Texas,United States,77041,Central,FUR-TA-1003,Furniture,Tables,Bevis Conference Table,729.90,1,0.15,-136.87
+CA-2025-1017,2025-08-06,2025-08-10,Standard Class,Julia West,Consumer,San Diego,California,United States,92024,West,TEC-PH-3002,Technology,Phones,Samsung Galaxy S8,1754.55,3,0.05,252.68
+CA-2025-1018,2025-08-19,2025-08-23,Standard Class,Eugene Barchas,Home Office,Seattle,Washington,United States,98103,West,OFF-PA-2004,Office Supplies,Paper,Xerox Copy Paper 20 lb,232.29,9,0.00,99.30
+CA-2025-1019,2025-08-28,2025-09-01,First Class,Maria Etezadi,Corporate,Philadelphia,Pennsylvania,United States,19140,East,TEC-AC-3003,Technology,Accessories,Logitech Wireless Mouse,658.64,8,0.05,172.80
+CA-2025-1020,2025-09-09,2025-09-13,Standard Class,Rick Duston,Consumer,Dallas,Texas,United States,75217,Central,FUR-CH-1002,Furniture,Chairs,Global Deluxe Stacking Chair,509.58,6,0.00,117.96
+CA-2025-1021,2025-09-22,2025-09-26,Second Class,Claire Gute,Consumer,Henderson,Kentucky,United States,42420,Central,OFF-AR-2005,Office Supplies,Art,Newell Fluorescent Bulbs,96.42,6,0.00,38.35
+CA-2025-1022,2025-10-03,2025-10-07,Standard Class,Sean O'Donnell,Corporate,Los Angeles,California,United States,90049,West,TEC-CO-3005,Technology,Copiers,Canon imageCLASS Printer,2099.85,3,0.05,482.58
+CA-2025-1023,2025-10-16,2025-10-20,Standard Class,Greg Tran,Consumer,Fort Lauderdale,Florida,United States,33311,South,FUR-BO-1004,Furniture,Bookcases,Sauder Classic Bookcase,348.45,1,0.15,-42.13
+CA-2025-1024,2025-10-29,2025-11-02,Second Class,Tom Ashbrook,Home Office,Chicago,Illinois,United States,60610,Central,OFF-AP-2002,Office Supplies,Appliances,Hoover Upright Vacuum,661.40,2,0.20,-120.45
+CA-2025-1025,2025-11-05,2025-11-09,Standard Class,Brosina Hoffman,Consumer,New York,New York,United States,10009,East,FUR-CH-1001,Furniture,Chairs,HON 5400 Series Task Chair,1219.90,5,0.05,216.94
+CA-2025-1026,2025-11-18,2025-11-22,Standard Class,Ken Heiss,Corporate,Houston,Texas,United States,77041,Central,TEC-PH-3001,Technology,Phones,Apple iPhone 11,4319.36,4,0.10,604.71
+CA-2025-1027,2025-11-27,2025-12-01,Standard Class,Julia West,Consumer,San Diego,California,United States,92024,West,FUR-FU-1005,Furniture,Furnishings,Novimex Swivel Armchair,816.60,4,0.10,60.13
+CA-2025-1028,2025-12-04,2025-12-08,Second Class,Eugene Barchas,Home Office,Seattle,Washington,United States,98103,West,TEC-AC-3003,Technology,Accessories,Logitech Wireless Mouse,246.99,3,0.05,64.80
+CA-2025-1029,2025-12-12,2025-12-16,Standard Class,Maria Etezadi,Corporate,Philadelphia,Pennsylvania,United States,19140,East,OFF-ST-2001,Office Supplies,Storage,Rogers Locking File Cabinet,837.15,3,0.10,139.13
+CA-2025-1030,2025-12-20,2025-12-24,First Class,Rick Duston,Consumer,Dallas,Texas,United States,75217,Central,TEC-MA-3004,Technology,Machines,Cisco TelePresence System,1131.93,1,0.30,-339.58
